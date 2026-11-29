@@ -41,6 +41,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 ## A
 
 - [Altern](https://altern.ai) - Find almost anything related to AI
+- [American AI Tools](https://americanaitools.com/) - Editorial directory of AI tools built in the United States, with a separate Canadian catalog and task-based comparison guides.
 - [AI Tools Submit](https://submitaitools.org/submit-your-ai-tool/) - Submit your AI tools
 - [Awesome AI Tools](https://github.com/mahseema/awesome-ai-tools) - A curated list of Artificial Intelligence Top Tools
 - [AI Directory](https://aidirectory.website) - Curated collection of AI-powered tools for productivity, creativity, and business.
