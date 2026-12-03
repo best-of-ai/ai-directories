@@ -250,6 +250,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [Tools](https://tools.so/) - Growing directory of the best AI tools on the internet.
 - [Tools Hub AI](https://toolshubai.com/) - Explore the best AI tools for every task
 - [ThatsMyAI](https://thatsmy.ai/) - Discover the right AI Apps and Certifications for your needs
+- [Taskade Genesis](https://www.taskade.com/ai/startups) - Turn one prompt into a working app. New subscribers: type code CYBER on the payment page at https://www.taskade.com/pricing for 30% off the first year of a yearly plan (ends December 31, 2026, 11:59 PM Pacific). Yearly plans and Max monthly qualify. Not monthly Starter, Pro, or Business. Not Enterprise or a one-time license.
 - [The Next AI Tool](https://thenextaitool.com) - Discover over 43K AI tools across 80+ categories
 - [TrustList](https://www.trustlist.ai/) - Your Trusted A.I. Guide. Discover the A.I. solutions that simplify your daily tasks.
 - [TrustedBy](https://www.trustedby.ai/) - AI Tools Trusted by Top Business Leaders, Operators & Professionals.
