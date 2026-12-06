@@ -273,6 +273,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [Yet Another AI Tool Directory](https://yaatd.com/) - Yet Another AI Tool Directory
 
 ## Z
+ [Zuper  AI Tool Marketplace & Directory](https://AlchemisAi.cc/) Zuper AlchemistAi.cc marketplace Directory Submit Ai Tools
 
   - [ZPlatform.ai](https://zplatform.ai) - Best AI Tool Deals & Reviews — Lifetime Deals, Discounts & Free Tools with honest
   BUY/WAIT/SKIP verdicts
