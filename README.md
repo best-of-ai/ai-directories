@@ -45,6 +45,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [Awesome AI Tools](https://github.com/mahseema/awesome-ai-tools) - A curated list of Artificial Intelligence Top Tools
 - [AI Directory](https://aidirectory.website) - Curated collection of AI-powered tools for productivity, creativity, and business.
 - [AI Corner](https://aicorner.net) - AI Tools Directory
+- [AI Eating The World](https://www.aieatingtheworld.com/tools) - AI tools directory with written verdicts, for engineers and tech leaders. Paid listings are labeled Sponsored.
 - [AiDirs](https://aidirs.best) - Discover and Share the Best AI Tools
 - [AI For Developers](https://aifordevelopers.org) - A curated list of AI DevTools
 - [AIMiracle MAG](https://aimiracle.ai) - Daily AI news, tool discoveries & tutorials
