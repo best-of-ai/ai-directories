@@ -261,6 +261,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 
 ## V
 
+- [VettGrid](https://vettgrid.com/) - Side-by-side AI tool comparison matrix and verified pricing-change ledger.
 - [Victrays](https://www.Victrays.com/) - Find Ai tools | Ai Prompts | Plugins
 
 ## W
