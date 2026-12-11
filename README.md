@@ -62,6 +62,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [AI Respo](https://airespo.com) - Find AI tools and learning resources.
 - [AI Scout](https://aiscout.net/) - AI Tools Directory
 - [AI Search Visibility & Optimization Tools](https://www.aeotools.space) - Directory of AI Search Visibility & Optimization Tools
+- [AI Selection Bureau (AI 選型局)](https://zvnuku2euqsjs.ok.kimi.link/) - Scenario-based AI tool rankings, release sources, and a free dependency self-assessment.
 - [AI Sites Net](https://ai-sites.net/) - Chinese AI Tools Directory
 - [AI Tools Arena](https://aitoolsarena.com/) - Your Ultimate Resource for AI Tools and Insights
 - [AI Tools Corner](https://aitoolscorner.com/) - Collection of best AI Tools,
