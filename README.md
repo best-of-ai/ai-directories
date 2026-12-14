@@ -203,6 +203,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [NeonRev](https://www.neonrev.com/) - One of the largest and best AI Tools Directory
 - [Nick Launches](https://nicklaunches.com/) - Launch platform for builders, AI startups, and SaaS founders to get discovered and earn a permanent dofollow backlink.
 - [Navfolders.com](https://navfolders.com/)) - Discover and share the best web resources. NavFolders helps you navigate the internet efficiently with curated collections, smart categorization, and powerful search tools.
+- [Noetio AI Marketing Tools](https://noetio.com/ai-marketing-tools) - Free directory of 770+ AI marketing tools in 9 groups. Price, free plan and features come from each vendor's own site, with sources and check dates. Free submission for makers.
 - [Not Human Search](https://nothumansearch.ai) - Agent-first search engine and directory. Indexes 8,000+ AI tools and MCP servers ranked by agentic readiness (llms.txt, OpenAPI, ai-plugin, MCP, structured API). Free to submit at /submit — no account required. Unique angle: ranks tools by how agent-usable they are, not just human-usable.
 
 ## O
