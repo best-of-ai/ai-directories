@@ -255,6 +255,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [TrustedBy](https://www.trustedby.ai/) - AI Tools Trusted by Top Business Leaders, Operators & Professionals.
 - [Toolkitly](https://www.toolkitly.com/) - Your Go-To Platform for Tech Tool Discussions, Innovations & Real-Time Updates!
 - [ToolDirs](https://tooldirs.com) - The Ultimate Tools Directory. Discover, and find the perfect AI tools.
+- [Tools Hub](https://tools-hub.sweetai.work) - Directory of 17,700+ AI and software tools with category browsing, comparisons and best-of guides
 
 ## U
 - [Uno Directory](https://uno.directory) - Curated directory of tools of all categories.
