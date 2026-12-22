@@ -118,6 +118,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [Beyond AI Tools](https://www.beyondaitools.com/) - AI tools, solutions, best practices, and more — all with multilingual support, aiming to foster AI adoption across the globe.
 - [Byblos AI](https://byblosai.com/) - Find AI tools and software using an AI search
 - [BuildVoyage](https://buildvoyage.com/) - A micro-saas directory for AI projects where the journey is what matters!
+- [Boilerplates Directory](https://boilerplates.directory) - Curated directory comparing SaaS boilerplates and starter kits by stack, pricing and features
 
 ## C
 
@@ -194,6 +195,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [Marketing Tools List](https://marketingtoolslist.com) - a curated list of marketing tools in various categories
 - [Most Popular AI Tools](https://mostpopularaitools.com) – Curated directory of trending AI tools across writing, design, coding, marketing & productivity.
 - [Makerhunt](https://makerhunt.io) - Join makers shipping every week on MakerHunt. One weekly hunt, real votes, and people who try new products first.
+- [MCPizy](https://mcpizy.com) - Directory of 900+ Model Context Protocol (MCP) servers with install snippets and live CheckMCP security scores
 
 
 ## N
@@ -217,6 +219,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 
 - [PoweredbyAI](https://poweredbyai.app) - AI TOOLS & PROMPTS!
 - [Productivity Tools](https://productivity.directory) - A curated productivity directory
+- [PWA Directory](https://pwa.directory) - Curated directory of Progressive Web Apps with install guides, categories and free maker submissions
 
 ## S
 
@@ -267,6 +270,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 
 - [Webspot](https://webspot.app/) - Find the Best Websites on the Internet in 2025
 - [WhatstheBigData.com](https://whatsthebigdata.com/ai-tools/) - Browse the top AI tools
+- [Web Apps Directory](https://webapps.directory) - Curated directory of browser-based web apps and AI tools with free submissions for makers
 
 ## Y
 
