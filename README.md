@@ -90,6 +90,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [AI Toolz Dir](https://www.aitoolzdir.com) - Submit your AI Tool to aitoolzdir and get a DR 27 Backlink for free
 - [AI Parabellum](https://aiparabellum.com) - Find Tomorrow's AI Tools Today
 - [AI Agent Store](https://aiagentstore.ai) - Find AI Agents and AI Agent building tools or list your own Agent.
+- [AI Agent Tools Index](https://aiagenttoolsindex.com/) - Browse agent tools by stack layer and estimate monthly operating costs.
 - [AI Agents Base](https://aiagentsbase.com) - Your All-in-One AI Agents Directory
 - [AI Agents List](https://aiagentslist.com/) - Discover and compare the best AI agents for your needs.
 - [AI Agents Listing](https://aiagentslisting.com/) - Directory of AI agents, MCP servers and agent skills, organized by category.
