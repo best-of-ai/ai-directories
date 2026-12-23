@@ -112,6 +112,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 ## B
 
 - [Best of AI](https://bestofai.io) - List of just best AI Tools
+- [Best MCP Servers](https://bestmcpservers.ai/) - Directory of Model Context Protocol (MCP) servers, clients, and tools organized by category.
 - [Based Tools](https://www.basedtools.ai/) - The most Based AI Directory.
 - [Best AI Tools org](https://www.best-ai-tools.org/) - Find & Learn AI Tools with AI ChatBot + free Academy
 - [Best of Web](https://www.bestofweb.site) – Startup and founder directory. Easy and fast to submit, includes a free dofollow backlink.
