@@ -21,6 +21,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
   - [G](#g)
   - [H](#h)
   - [I](#i)
+  - [K](#k)
   - [L](#l)
   - [M](#m)
   - [N](#n)
@@ -178,9 +179,10 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [Intelligent Tools](https://intelligenttools.co/) - AI Tools Directory with honest reviews
 - [Indiehunt](https://indiehunt.io) - Launch your AI project on Indiehunt.
 
-##K 
+## K
 
- -[Kick Product](https://kickproduct.com/) - Fair Launch platform for SaaS Product (including AI tools )
+- [Kick Product](https://kickproduct.com/) - Fair Launch platform for SaaS Product (including AI tools )
+- [KKB.ai](https://kkb.ai/) - Browse AI tools by category and pricing in English, Chinese and Japanese.
 
 ## L
 
