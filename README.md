@@ -276,6 +276,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 
   - [ZPlatform.ai](https://zplatform.ai) - Best AI Tool Deals & Reviews — Lifetime Deals, Discounts & Free Tools with honest
   BUY/WAIT/SKIP verdicts
+  - [ZoneIA](https://zoneia.fr) - French-language AI tools directory with pricing, comparisons and alternatives
 
 # Add Yours
 
