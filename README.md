@@ -187,6 +187,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [LineZine AI Tool Directory](https://linezine.com/ai-tool-directory) - Curated list of AI tools for business use
 - [ListYourTool](https://www.listyourtool.com/) - Discover the best AI tools in one place
 - [Launch Vault](https://www.launchvault.dev/) - The Ultimate Product Launch Platform for Indie Hackers and Startups
+- [LynxFlow](https://www.lynxflow.co/) - Curated bilingual directory of 410 AI tools across 20 categories with daily link checks and open JSON API.
 
 ## M
 
