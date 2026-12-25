@@ -109,6 +109,8 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [Aura++](https://auraplusplus.com) - Launch your project and get a featured launch blog post, social media promotions, high authority dofollow backlink and traffic.
 - [AIToolsHunt](https://aitoolshunt.com) - Comprehensive AI tools directory to discover the latest AI tools
 
+- [Awesome Free AI](https://awesome-free-ai.yanstd.dev/) - Daily-checked open-source directory of free AI APIs, coding agents, chat apps, media generators, and free GPUs with limits and a public JSON API.
+
 ## B
 
 - [Best of AI](https://bestofai.io) - List of just best AI Tools
