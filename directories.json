@@ -76,6 +76,26 @@
   },
   {
     "categories": [
+      "AI"
+    ],
+    "description": "Curated AI tools directory (DR 59) with free listing (24-72h review), built-in traffic analytics, and optional $9.9 Pro instant listing.",
+    "is_active": true,
+    "name": "AI Jet",
+    "pricing_type": "freemium",
+    "slug": "ai-jet",
+    "submission_url": "https://aijet.cc/submit",
+    "url": "https://aijet.cc",
+    "auth_type": "oauth",
+    "captcha_type": "none",
+    "requires_login": true,
+    "pricing_signals": [
+      "free_with_badge",
+      "paid_fast_track"
+    ],
+    "site_status": "active"
+  },
+  {
+    "categories": [
       "General"
     ],
     "description": "Submit your product to All Startups Info to reach your target audience.",
