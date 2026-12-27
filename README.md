@@ -218,6 +218,9 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [PoweredbyAI](https://poweredbyai.app) - AI TOOLS & PROMPTS!
 - [Productivity Tools](https://productivity.directory) - A curated productivity directory
 
+## R
+- [RankInPublic](https://rankinpublic.xyz/agents) - Curated SaaS & AI product directory and weekly tournament launchpad (DR 55) with a public keyless Agent Submission API (`/api/agent/submit`, `/llms.txt`).
+
 ## S
 
 - [Startuplist.in](https://startuplist.in/) - Get free backlinks to boost your SEO and get more traffic to your website.
