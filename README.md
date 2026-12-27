@@ -37,6 +37,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 ## Featured Directories
 
 - **[Productivity Directory](https://productivity.directory)** - Find, Search & Review AI Productivity Tools
+- [IPtorch](https://iptorch.com/mechanical-prior-art-search) - Pay-per-run US and EP mechanical patent prior-art search and element-by-element claim charts, with a free MCP connector.
 
 ## A
 
