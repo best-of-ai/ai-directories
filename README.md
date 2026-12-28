@@ -219,7 +219,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [Productivity Tools](https://productivity.directory) - A curated productivity directory
 
 ## S
-
+- [skillwaala.com](https://www.skillwaala.com/) - SkillWaala is an AI discovery hub offering 4,000+ AI tools, curated prompts, the latest AI news, and learning resources to help users explore and make the most of AI.
 - [Startuplist.in](https://startuplist.in/) - Get free backlinks to boost your SEO and get more traffic to your website.
 - [Stratup.ai](https://stratup.ai/) - AI-Powered Startup Ideas and Tools to Fuel Your Entrepreneurial Journey
 - [Startup Tools List](https://startuptoolslist.com) - Find Best Tools For Start Your Startup
