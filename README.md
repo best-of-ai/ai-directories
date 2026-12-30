@@ -255,6 +255,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [TrustedBy](https://www.trustedby.ai/) - AI Tools Trusted by Top Business Leaders, Operators & Professionals.
 - [Toolkitly](https://www.toolkitly.com/) - Your Go-To Platform for Tech Tool Discussions, Innovations & Real-Time Updates!
 - [ToolDirs](https://tooldirs.com) - The Ultimate Tools Directory. Discover, and find the perfect AI tools.
+- [twenty47tools](https://www.twenty47tools.com/) - A curated directory of more than 2,250 AI tools, organized by skill and use case across audio, code, data, image, text and video.
 
 ## U
 - [Uno Directory](https://uno.directory) - Curated directory of tools of all categories.
