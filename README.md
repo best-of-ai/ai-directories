@@ -258,6 +258,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 
 ## U
 - [Uno Directory](https://uno.directory) - Curated directory of tools of all categories.
+- [UseAITools.me](https://useaitools.me/developers/) - Independent B2B AI tools, MCP servers, and SaaS TCO calculator directory across 12 categories with free tool submission, Google One-Click vendor page claiming, and live GEO readiness badges.
 
 ## V
 
