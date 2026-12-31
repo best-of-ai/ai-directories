@@ -165,6 +165,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [Agent Index](https://aiagentindex.com/) - Directory of AI agents, agent tools, MCP servers and AI agencies
 - [Altworthy](https://altworthy.com/is-there-an-ai-for) - Find AI tools by task and check which company owns each one.
 - [ai0006](https://ai0006.com/) - Open directory of 516 tracked LLMs, live leaderboards, 18 free API pools, 145 MCP presets, and free developer cost calculators.
+- [AI Selection Bureau (AI 選型局)](https://zvnuku2euqsjs.ok.kimi.link/) - Scenario-based AI tool rankings, release sources, and a free dependency self-assessment.
 
 ## B
 
@@ -255,6 +256,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [FreeAIFind](https://freeaifind.com/) - Curated directory of verified free, no-signup, and no-credit-card AI tools.
 - [Fluye por la Web](https://fluyeporlaweb.com/) - Spanish curated directory of free web utilities, open-source repos & AI tools.
 - [Free AI Tools](https://freeaitools.net) - Reviewed directory of free and freemium AI tools, with open-source alternatives and side-by-side comparisons.
+- [firfun](https://firfun.com) - Free, human-curated directory for AI agents, indie games, apps and more
 ## G
 
 - [Grabon AI Directory](https://www.grabon.in/indulge/ai-tools/) - The World’s Best & Largest Directory Of AI Tools
@@ -470,6 +472,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [ToolTicker](https://toolticker.tools/) - Daily AI tool rankings across Coding, Image, Video, and Audio scored with open, verifiable linear math across public adoption, 30-day builder velocity, developer discussions, and search interest signals.
 - [twenty47tools](https://www.twenty47tools.com/) - A curated directory of more than 2,250 AI tools, organized by skill and use case across audio, code, data, image, text and video.
 - [Toolatlas](https://toolatlas.apps.grok.bot) - Free directory of 1,200+ AI tools, updated daily from Product Hunt, Hacker News, GitHub and Hugging Face.
+- [techdomina](https://techdomina.com) - A curated directory of AI tools for small business owners, organized by the job you need done.
 
 ## U
 - [Uno Directory](https://uno.directory) - Curated directory of tools of all categories.
