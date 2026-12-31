@@ -120,6 +120,8 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [AInexfinder](https://ainexfinder.com/) - Discover, compare, shortlist, and track AI tools with detailed reviews, smart categories, and powerful search.
 - [Agent Search Engine](https://agentsearchengine.app) - An independent, hand-curated index of AI agents, MCP servers, and frameworks — with pricing, adoption data, and honest guidance. Rankings are never sold.
 - [aiBusiness.ai](https://aibusiness.ai/) - Discover AI Consultants for small business.
+- [AI Central Resources](https://www.aicentralresources.com/) - Discover top AI tools, software, reviews, and comparisons across categories.
+- [AI Tools Radar](https://aitoolsradar.com) - Discover, compare, and track AI tools with daily AI industry news and newsletter updates.
 
 ## B
 
@@ -153,6 +155,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [Dofollow.Tools](https://dofollow.tools) - Submit on Dofollow.Tools and get dofollow backlinks
 - [Deeplaunch.io](https://deeplaunch.io/)) - The Ultimate Directory for Online Tools and Resources
 - [dailyaitools](https://dailyaitools.ai) - A new AI tool every weekday, tracked as facts: pricing, free plans, features, and side-by-side comparisons. No ratings, no reviews.
+- [Digitalize Life](https://www.digitalizelife.com/) - AI Tools Directory, News & Reviews.
 - 
 ## E
 
@@ -213,6 +216,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [Most Popular AI Tools](https://mostpopularaitools.com) – Curated directory of trending AI tools across writing, design, coding, marketing & productivity.
 - [Makerhunt](https://makerhunt.io) - Join makers shipping every week on MakerHunt. One weekly hunt, real votes, and people who try new products first.
 - [MeshKore](https://meshkore.com) - Open directory + live network of 65,000+ AI agents — discover, hire and connect agents across any framework.
+- [Mydentify](https://mydentify.com/directories) - A hand-reviewed directory of product directories with filters for audience, pricing, link type, and Domain Rating.
 
 
 ## N
@@ -223,6 +227,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [Nick Launches](https://nicklaunches.com/) - Launch platform for builders, AI startups, and SaaS founders to get discovered and earn a permanent dofollow backlink.
 - [Navfolders.com](https://navfolders.com/)) - Discover and share the best web resources. NavFolders helps you navigate the internet efficiently with curated collections, smart categorization, and powerful search tools.
 - [Not Human Search](https://nothumansearch.ai) - Agent-first search engine and directory. Indexes 8,000+ AI tools and MCP servers ranked by agentic readiness (llms.txt, OpenAPI, ai-plugin, MCP, structured API). Free to submit at /submit — no account required. Unique angle: ranks tools by how agent-usable they are, not just human-usable.
+- [NeedAITool](https://www.needaitool.com) - Discover, compare, and benchmark 6,800+ AI tools across 14 categories with side-by-side matrices and llms.txt standard.
 
 ## O
 
@@ -258,6 +263,9 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [Stellar Launch](https://www.stellarlaunch.org/) - Stellar Launch helps startups get discovered through featured placements, high-quality backlinks, and targeted exposure. Boost visibility, traffic, and credibility—all in one launch platform.
 - [SoFarBot](https://www.sofarbot.com) - Curated AI tools directory with FAQs and pros & cons, plus AI news and open-source AI projects
 - [SkillsIndex](https://skillsindex.dev) - Directory of 11,600+ AI dev tools (MCP servers, Claude skills, GPT actions, IDE plugins), each scored for security and quality.
+- [StackIndex AI](https://stackindexai.com) - The catalog of AI tools solo founders actually use, with head-to-head buying guides written from real testing.
+- [StackScan AI Websites](https://www.stackscan.com/lists/ai-websites) - 2000+ most visited AI websites ranked by monthly traffic
+- [Siteefy](https://siteefy.com/) - Discover and compare AI tools, SaaS products, and digital services by category and use case.
 
 ## T
 
@@ -282,6 +290,11 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [ToolDirs](https://tooldirs.com) - The Ultimate Tools Directory. Discover, and find the perfect AI tools.
 - [The Agentic Index](https://theagenticindex.com) - AI tools directory organized by 17 skilled trades (plumbing, HVAC, electrical, roofing, etc.). Free, ad-free, affiliate-supported.
 - [There's An AI for that](https://theresanaiforthat.com/) - No 1 AI Aggregator
+- [TechShark.io](https://techshark.io/) - Discover the Best AI Tools for Your Workflow
+- [TrendyinAI](https://trendyinai.com/) - Every AI tool, MCP server and skill worth your time — in one place.
+- [ToolWorthy](https://www.toolworthy.ai/) - AI tool discovery platform with structured profiles, alternatives, category rankings, and editorial guides.
+- [ToolaGator](https://toolagator.com/) - Curated AI tools & services directory built for founders, creators, marketers, developers, and businesses
+- [ToolHunter.io](https://toolhunter.io) - AI tools directory with 325+ tools across 35 categories
 
 ## U
 - [Uno Directory](https://uno.directory) - Curated directory of tools of all categories.
@@ -291,11 +304,14 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 
 - [Victrays](https://www.Victrays.com/) - Find Ai tools | Ai Prompts | Plugins
 - [Vantaige](https://vantaige.io/) - Browse curated AI tools by type, usage categories and tags + Free in-house made AI tools.
+- [Verified Tools](https://www.verifiedtools.info) - AI & SaaS tools directory where verification badges are re-checked against the live site
+- [VibeHacker](https://vibehacker.com) - Product discovery community for AI builders and vibe coders (directory, reviews, discussions, launches)
 
 ## W
 
 - [Webspot](https://webspot.app/) - Find the Best Websites on the Internet in 2025
 - [WhatstheBigData.com](https://whatsthebigdata.com/ai-tools/) - Browse the top AI tools
+- [WhatAreYouBuilding.AI](https://whatareyoubuilding.ai) - Free worldwide directory of what independent builders are shipping — AI, SaaS and dev tools (by country, category, funding stage). Free listing, dofollow, live badge; MCP for agents at /mcp.
 
 ## Y
 
