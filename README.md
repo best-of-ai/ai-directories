@@ -139,6 +139,18 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [Agent Security Index](https://agentsecurityindex.com/) - Independent, vendor-neutral directory of 102 AI agent security tools across guardrails, MCP gateways, runtime security, red teaming, agent identity and audit.
 - [AITrustList](https://aitrustlist.com) - AI software directory ranked by estimated monthly visits and traffic growth, not paid placement — every entry carries named-editor pros and cons plus a last-verified date.
 - [AI Tool Web Dir](https://aitoolwebdir.com) - 165 hand-picked AI tools across 12 categories, with pricing comparison and an open submission form
+- [Artificial Intelligence Tools List (AITL)](https://www.artificialintelligencetoolslist.com) - AI tools directory with pricing labels, use cases, roles and side-by-side comparison
+- [AIToolsRecap](https://aitoolsrecap.com) - Independent AI tools directory with tested reviews, comparisons and daily AI news.
+- [AI Made Easy](https://aimadeeasy.app) - 1,400+ AI tools sorted by job, with a published 0 to 100 score, dated prices and free listing.
+- [AIToolPier](https://aitoolpier.com) - Hand-picked AI tools by category, with features, pricing and alternatives.
+- [AI Webcatalog](https://ai-webcatalog.space/ru) - Russian-language AI tools directory with verified pricing, payment methods, and free tool submissions.
+- [AI Agency Search](https://aiagencysearch.com) - Directory of AI agencies for automation, development and consulting, with free listings for agencies.
+- [AIWget](https://aiwget.com) - Curated B2B AI software directory with hands-on API/MCP benchmarks and free Ahrefs DR checker.
+- [American AI Tools](https://americanaitools.com/) - Editorial directory of AI tools built in the United States, with a separate Canadian catalog and task-based comparison guides.
+- [AI Tool Dealer](https://aitooldealer.com) - Independent multi-market AI software directory cataloging 200+ tools across 10 categories with pricing comparisons and private access.
+- [AINORAV](https://ainorav.com) - Free AI tools directory with tutorials and guides
+- [AI Eating The World](https://www.aieatingtheworld.com/tools) - AI tools directory with written verdicts, for engineers and tech leaders. Paid listings are labeled Sponsored.
+- [AI Tool Compass](https://aitoolcompass.net) - Independent AI tools directory with sourced, dated pricing, free-plan and API facts, and an open CC BY 4.0 dataset
 
 ## B
 
@@ -156,6 +168,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [Build Stack Tools](https://buildstacktools.com) - Free directory of AI coding tools and app builders, with alternatives, comparisons and pricing pages. Free listing via /submit.
 - [BestAIApp](https://bestaiapp.co) - Independent reviews and side-by-side comparisons of AI and SaaS tools, with pricing checked on vendor sites.
 - [BuildStack](https://buildstack.tier11.com) - Type a job and get the best-fit AI tools, ranked with dated prices and plain-English strengths and watch-outs. Free.
+- [Best Premium AI Tools](https://www.thebestaitool.top/) - Browse paid AI tools and compare plans by use case.
 
 ## C
 
@@ -166,6 +179,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [CogList AI](https://coglist.com/) - AI Agents/Tools Directory and List for Indie Hackers in Project Building.
 - [ChatDevelopers.com](https://chatdevelopers.com) - A curated directory of AI chat tools, SDKs, APIs, and frameworks for developers building LLM-powered products.
 - [Creati.ai](https://creati.ai/) - Multilingual directory of 27,000+ AI tools and agents, with monthly rankings, reviews and daily AI news in 9 languages.
+- [Checked](https://checked.tools) - Directory of AI tools with starting prices read from each tool's own pricing page.
 
 
 ## D
@@ -183,6 +197,8 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [Draqee](https://draqee.com) - A curated directory of AI tools with hands-on reviews, comparisons, and practical guides — every tool is tested before it is recommended.
 - 
 - [DSHSeek](https://dshseek.com) - The unofficial plugin directory & news hub for DeepSeek Harness: plugins, themes, clients, tutorials and community projects.
+- [draftlab](https://getdraftlab.com/launch) - The community platform where people share what they make with AI, and how they make it, with the tools, prompts and costs behind it.
+- [directory.tools](https://directory.tools/) - Verified AI tools directory, every tool checked live with a visible last-checked date.
 ## E
 
 - [EliteAI Tools](https://eliteai.tools) - AI tools directory, exclusively featuring high-quality AI tools
@@ -215,6 +231,10 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [forkalt](https://forkalt.com) - Directory of open-source and free alternatives to paid AI and pro software, with side-by-side model comparisons.
 - [FindAIforWork](https://findaiforwork.com) - A curated directory of AI tools organized by work scenario, with reviewed listings and a free submission page.
 - [FoundrList](https://www.foundrlist.com/) - Weekly launch platform and directory for AI tools and SaaS, with a free launch option
+- [FMF Tools Directory](https://tools.fmf-x402.workers.dev) - Live-tested catalog of MCP servers and pay-per-call agent APIs, re-tested daily.
+- [Findly.tools](https://findly.tools/) - Directory of 5,800+ SaaS and AI tools. Free listing, or a one-time Premium listing
+- [FreeAIRepo](https://www.freeairepo.com) - Directory of 22,000+ open-source AI tools from GitHub, with commercial-use license, hardware and setup checks for each.
+- [FreeAIFind](https://freeaifind.com/) - Curated directory of verified free, no-signup, and no-credit-card AI tools.
 ## G
 
 - [Grabon AI Directory](https://www.grabon.in/indulge/ai-tools/) - The World’s Best & Largest Directory Of AI Tools
@@ -241,6 +261,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [IndexOf.AI](https://indexof.ai/) - Discover, Explore & Submit the Best AI Tools
 - [INITE Atlas](https://inite.ai/en/atlas) - AI tools for work, ranked by real use; free submission at [inite.ai/en/atlas/submit](https://inite.ai/en/atlas/submit)
 - [Intelsi](https://intelsi.si/) - Frontier AI assistants and lab policy directory with sourced comparisons.
+- [InfiniOffice](https://infinioffice.com/) - Problem-first directory of AI tools, open-source software, MCP servers and workflow recipes for small businesses.
 
 ## J
 
@@ -294,6 +315,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [OpenTools](https://opentools.ai/) - Chat with our GPT to find the right AI tool for you
 - [OpenFuture AI](https://openfuture.ai/) - Largest Tools Directory, Fastest Update, The Most Accurate Database
 - [Orbic AI](https://orbic.ai) - Largest GPT Store And AI Tools Directory
+- [OpenOrbia](https://openorbia.com/) - Weekly free launches for free and open-source AI tools, with no paid placement
 
 ## P
 
@@ -306,6 +328,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [Pickfinch](https://pickfinch.com) - AI tools curated and ranked by use case, with published editorial scoring and source-linked releases.
 - [Present of AI](https://presentofai.com) - AI company directory and jobs board tracking 900+ AI companies and their open roles
 - [Perq](https://perq.sh) - Verified free AI credits and startup perks, with an agent skill and MCP server.
+- [PeerPush](https://peerpush.com) - Launch and discover AI tools and software, with structured listings that AI assistants can read via API and MCP
 
 ## Q
 
@@ -317,6 +340,9 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [Ranked Agents](https://ranked-agents.vercel.app) - S/A/B tier list of AI agents and automation tools (coding, browser, voice, frameworks, no-code) with head-to-head comparisons
 - [RespawnStack](https://respawnstack.com) - Curated directory of AI tools for game developers.
 - [RegHelm](https://reghelm.com) - Independent verdicts on the AI tools worth paying for, tested for small teams. Free listings; submit at https://reghelm.com/submit/
+- [Roopedia](https://roopedia.com/submit) - Bilingual (EN/FR) AI tools, verified SaaS pricing (<30d), and MCP server security directory (100% SFW, zero affiliate links)
+- [RankedAITool](https://rankedaitool.com) - An AI tools directory where every listing is hands-on tested and every entry price is verified by a person, with the confirmation date shown on each listing.
+- [ReviewRamble](https://www.reviewramble.com) - Independent reviews of AI tools, models and MCP servers, with ratings, current prices and comparisons.
 
 ## S
 
@@ -348,6 +374,9 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [SaaSToolIndex](https://saastoolindex.com/) - Index of SaaS and AI tools with pricing, free tiers, limits and the official source each profile was checked against.
 - [SkillHey](https://skillhey.com) - Curated directory of AI agent skills for Claude Code, Codex, and Cursor.
 - [Shapeless Directory](https://shapelessai.com/ai-tools/submit) - Free listing for any real software tool, reviewed against the maker's own site, with a followed link while the "Featured on ShapelessAI" badge is on your homepage. Agents can submit through the MCP server at shapelessai.com/mcp.
+- [SaaSquirrel](https://www.saasquirrel.com) - Free weekly launch platform for indie apps, SaaS and AI tools. Every submission is reviewed by hand, with followed links on every listing.
+- [Siftelo](https://siftelo.com/) - Daily curated English AI tools directory with automated 4-hour live uptime verification.
+- [Stepthrough AI Tools Directory](https://ynteractive.com/content/ai-tools) - Free, hand-reviewed directory of 2,400+ AI tools for work. Free submission by form, or by agents via a no-key API and MCP server (no CAPTCHA).
 
 ## T
 
@@ -389,6 +418,14 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [The AI Directory](https://theaidirectory.ai) - Multilingual (EN/ES/FR/DE) directory of 600+ AI tools by category. Free listing and free featured spots for makers.
 - [The AI Ledger](https://ailedger.uk) - Independent reviews and scores of AI tools for UK and US accountants and bookkeepers
 - [TheAIToolsDir](https://theaitoolsdir.com) - Directory of AI tools with free and featured listings
+- [Tooldex](https://tooldex.app/) - Browse AI tools by task and compare pricing, free plans, and usage limits with dated checks and links to official sources.
+- [TokenMost](https://tokenmost.com) - AI token free-credit & discount intelligence site, 260+ offers verified daily
+- [Toolie](https://gotoolie.com) - Task-first AI tool finder: describe a task, get 1-3 honest AI tool picks with free-plan notes and alternatives.
+- [TheToolsVerse](https://thetoolsverse.com/) - AI tools directory where every price and free-plan limit is checked on the vendor's own page and dated
+- [Toplists](https://toplists.pro) - Editorial shortlists of AI tools, experts and playbooks, with sources you can check
+- [ToolsChart](https://toolschart.com) - AI tools directory in 12 languages, with pricing tiers, free allowances and limitations listed per tool
+- [TechWorld AI Tools](https://techworldaitools.com/) - Free directory of 1,989 AI tools in 18 categories, with free plans listed first.
+- [TechGenerous](https://techgenerous.com) - Free alternatives to paid AI tools, with each free tier checked against the vendor's page.
 
 ## U
 - [Uno Directory](https://uno.directory) - Curated directory of tools of all categories.
@@ -401,6 +438,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [Verified Tools](https://www.verifiedtools.info) - AI & SaaS tools directory where verification badges are re-checked against the live site
 - [VibeHacker](https://vibehacker.com) - Product discovery community for AI builders and vibe coders (directory, reviews, discussions, launches)
 - [Vinggle](https://vinggle.com) - AI Tools Directory curating the best AI tools for productivity, marketing, and founders.
+- [VettGrid](https://vettgrid.com/) - Side-by-side AI tool comparison matrix and verified pricing-change ledger.
 
 ## W
 
@@ -408,6 +446,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [WhatstheBigData.com](https://whatsthebigdata.com/ai-tools/) - Browse the top AI tools
 - [WhatAreYouBuilding.AI](https://whatareyoubuilding.ai) - Free worldwide directory of what independent builders are shipping — AI, SaaS and dev tools (by country, category, funding stage). Free listing, dofollow, live badge; MCP for agents at /mcp.
 - [WarpNav](https://warpnav.com/) - Chinese-language AI tools directory with categorized official links, open-source project write-ups and beginner AI explainers.
+- [What AI-use](https://whatai-use.com/) - AI tool directory: Full info for each tool, verified pricing, alternatives and how to connect it via API, CLI or MCP
 
 ## Y
 
