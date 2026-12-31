@@ -21,6 +21,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
   - [G](#g)
   - [H](#h)
   - [I](#i)
+  - [J](#j)
   - [L](#l)
   - [M](#m)
   - [N](#n)
@@ -128,6 +129,10 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [AI-All](https://www.ai-all.info/) - Curated directory of 1,600+ verified AI tools with in-depth model reviews and a daily-updated open-source AI leaderboard.
 - [Axiomi](https://axiomi.si/) - Open-weight and local LLM directory with guides, VRAM notes, and research feeds.
 - [AI Tools Directory.SI](https://aitoolsdirectory.si/) - A curated AI tools directory for discovering the best tools by category — and for makers to submit theirs and get found.
+- [AIForgeHub](https://aiforgehub.tools) - AI tools explained in plain words, with real prices.
+- [Agent Cookbook](https://agentcookbook.dev) - Free directory of 75 real AI agent setups, including 20 that people made money with, each with its source link and a copyable prompt and steps.
+- [Agent Stack Directory](https://agentstackdirectory.com) - Checked directory of infrastructure for AI agents (browsers, sandboxes, memory, search) with side-by-side comparison pages. Free submissions.
+- [AgentStackWatch](https://agentstackwatch.com) - Free tracker of AI agents with sourced pricing, comparisons and a quiz to pick one
 
 ## B
 
@@ -151,6 +156,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [Cloudbooklet AI](https://www.cloudbooklet.net/) - Cloudbooklet AI Tools.
 - [CogList AI](https://coglist.com/) - AI Agents/Tools Directory and List for Indie Hackers in Project Building.
 - [ChatDevelopers.com](https://chatdevelopers.com) - A curated directory of AI chat tools, SDKs, APIs, and frameworks for developers building LLM-powered products.
+- [Creati.ai](https://creati.ai/) - Multilingual directory of 27,000+ AI tools and agents, with monthly rankings, reviews and daily AI news in 9 languages.
 
 
 ## D
@@ -165,6 +171,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [dailyaitools](https://dailyaitools.ai) - A new AI tool every weekday, tracked as facts: pricing, free plans, features, and side-by-side comparisons. No ratings, no reviews.
 - [Digitalize Life](https://www.digitalizelife.com/) - AI Tools Directory, News & Reviews.
 - [Drydock](https://drydock.si/) - AI agent frameworks, MCP, coding agents, and developer tooling directory.
+- [Draqee](https://draqee.com) - A curated directory of AI tools with hands-on reviews, comparisons, and practical guides — every tool is tested before it is recommended.
 - 
 ## E
 
@@ -174,6 +181,8 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [Expify](https://www.expify.ai) - Biggest AI tools directory in the planet.
 - [Earlyhunt](https://earlyhunt.com) - Hunt early products, and launch on Earlyhunt.
 - [EcomAgentHub](https://ecomagenthub.com/) - Ecommerce-focused AI tool directory with comparisons and workflow guides.
+- [EffectHub](https://effecthub.net) - AI tools catalog where every tool gets an Effect and a Trust score, alternatives and vs pages; free listing with a badge
+- [Essa Mamdani AI Model Directory](https://essamamdani.com/ai-models) - Browse AI models by provider and capability, with a natural-language finder for local hardware fit.
 
 ## F
 
@@ -189,6 +198,9 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [flowtools](https://www.flowtools.co) - Your first stop for smart AI tool decisions
 - [FastLaunch](https://fastlaunch.io/) - FastLaunch - Launch & Discover Amazing Products  
 - [FalcoScan](https://falcoscan.com) - Directory and market tracker for 7,000+ AI tools across 29 markets
+- [Free Tier Finder](https://freetierfinder.com/) - Free tiers and credits for 134 AI and SaaS tools, each checked against the vendor's pricing page with the date
+- [FyndMyAI](https://fyndmyai.com) - Curated directory of 6,800+ AI tools, 270+ AI agents and 4,200+ Grok Bot templates, updated every weekday. Free listing submissions (paid premium placement available).
+- [forkalt](https://forkalt.com) - Directory of open-source and free alternatives to paid AI and pro software, with side-by-side model comparisons.
 ## G
 
 - [Grabon AI Directory](https://www.grabon.in/indulge/ai-tools/) - The World’s Best & Largest Directory Of AI Tools
@@ -203,6 +215,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [HeyAIworld](https://heyaiworld.com/) - All-in-one platform for finding best AI tools, people to follow, best AI tools for each profession and more.
 - [HaiAi123](https://www.haiai123.com/) - Global AI tools directory with 1,400+ tools across 17 categories, available in English, Simplified Chinese and Traditional Chinese.
 - [HuntAITools](https://huntaitools.online) - Human-curated AI tools directory with 90+ tools, DR benchmarks, and an LLM API pricing index
+- [HList](https://hlist.cc) - Honest AI tools directory: hand-checked reviews in 4 languages, China accessibility data, live GitHub stats, free tools.json API and MCP server
 
 ## I
 
@@ -213,6 +226,11 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [IndexOf.AI](https://indexof.ai/) - Discover, Explore & Submit the Best AI Tools
 - [INITE Atlas](https://inite.ai/en/atlas) - AI tools for work, ranked by real use; free submission at [inite.ai/en/atlas/submit](https://inite.ai/en/atlas/submit)
 - [Intelsi](https://intelsi.si/) - Frontier AI assistants and lab policy directory with sourced comparisons.
+
+## J
+
+- [JuicyAgents](https://juicyagents.com) - Directory of AI agents, agent skills and task guides for small businesses, with setup steps for tools like ChatGPT, Claude, Codex and n8n.
+
 
 ##K 
 
@@ -236,6 +254,8 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [Mydentify](https://mydentify.com/directories) - A hand-reviewed directory of product directories with filters for audience, pricing, link type, and Domain Rating.
 - [MacNative](https://macnative.io) - Curated macOS app directory with a dedicated AI & Automation category for Mac-native AI assistants, agents, and local-model tools.
 - [mcptools.si](https://mcptools.si) - Curated directory of Model Context Protocol servers. Filter by tag.
+- [MeetNewAI](https://meetnewai.com) - AI tools, AI games and MCP servers you can browse by the job you need done.
+- [MCPNavi](https://mcpnavi.jp/en/) - Japanese and English directory of MCP services that connect AI agents such as ChatGPT and Claude to data and tools. Free listing request form.
 
 
 ## N
@@ -264,10 +284,12 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [Pro Launch](https://prolaunch.net) - Pro Launch gives you a scheduled spotlight, a permanent project page and high-quality backlinks designed to keep driving clicks and search visibility after launch day.
 - [PulseGate](https://www.pulsegate.ai) - The global software index: public apps, models, agents and infrastructure, indexed as they ship, with no editorial gate
 - [PostLaunchKit](https://postlaunchkit.com/directory/) - Human-reviewed directory of free tools and projects, with a read API, submit API and llms.txt for AI agents.
+- [Public Prompts](https://www.publicprompts.art/) - Independent AI tools directory with category and pricing filters; paid, reviewed owner submissions.
 
 ## R
 
 - [Ryza](https://ryza.si/) - AI productivity tools for email, notes, study, and everyday work.
+- [Ranked Agents](https://ranked-agents.vercel.app) - S/A/B tier list of AI agents and automation tools (coding, browser, voice, frameworks, no-code) with head-to-head comparisons
 
 ## S
 
@@ -291,6 +313,9 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [StackIndex AI](https://stackindexai.com) - The catalog of AI tools solo founders actually use, with head-to-head buying guides written from real testing.
 - [StackScan AI Websites](https://www.stackscan.com/lists/ai-websites) - 2000+ most visited AI websites ranked by monthly traffic
 - [Siteefy](https://siteefy.com/) - Discover and compare AI tools, SaaS products, and digital services by category and use case.
+- [SellBetterAI](https://sellbetterai.com/) - A curated directory to discover and compare AI tools for sales, marketing, ecommerce, and business workflows.
+- [Stackdrop (getstackdrop.com)](https://getstackdrop.com/) - AI tools directory for vibe coders with 125+ tools, recommended stacks by goal and side-by-side comparisons
+- [ShipRadar](https://shipradarai.com) - Plain-English reviews of AI tools for everyday jobs, with prices checked on each maker's own pricing page.
 
 ## T
 
@@ -322,6 +347,8 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [ToolHunter.io](https://toolhunter.io) - AI tools directory with 325+ tools across 35 categories
 - [TrueIQ](https://trueiq.si/) - LLM evaluation, benchmarks, detectors, and observability directory.
 - [The Agents Index](https://theagentsindex.com) - Directory of AI agents, agent frameworks and agentic tools.
+- [The AI Till](https://theaitill.com/tools/) - Directory of AI tools for UK small businesses and trades, with prices and free plans checked on each provider's own page.
+- [ToolNaviq](https://toolnaviq.com) - An English and Chinese AI tool directory with task guides, official-source links and clear verification labels.
 
 ## U
 - [Uno Directory](https://uno.directory) - Curated directory of tools of all categories.
@@ -340,6 +367,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [Webspot](https://webspot.app/) - Find the Best Websites on the Internet in 2025
 - [WhatstheBigData.com](https://whatsthebigdata.com/ai-tools/) - Browse the top AI tools
 - [WhatAreYouBuilding.AI](https://whatareyoubuilding.ai) - Free worldwide directory of what independent builders are shipping — AI, SaaS and dev tools (by country, category, funding stage). Free listing, dofollow, live badge; MCP for agents at /mcp.
+- [WarpNav](https://warpnav.com/) - Chinese-language AI tools directory with categorized official links, open-source project write-ups and beginner AI explainers.
 
 ## Y
 
