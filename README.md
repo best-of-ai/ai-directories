@@ -111,6 +111,11 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [Appscribed](https://appscribed.com/) - AI tools directory and submission platform for discovering and listing AI software.
 - [AIHumanLove](https://aihumanlove.com) - Free AI tools directory with 1,500+ tools, 175+ prompt library, free courses, and interactive experiments. EN/ES/PT.
 - [AI Tools For You](https://aitoolsfor.you/) - Find practical AI tools for solopreneurs, creators, and small businesses.
+- [AI What's On](https://aiwhatson.com/) - Curated, ad-free directory of AI conferences, summits, hackathons, expos & online talks worldwide
+- [AISO Tools](https://aisotools.com/) - Curated AI tools directory optimized for AI search (ChatGPT, Perplexity, Gemini). 790+ tools across 21 categories, with side-by-side comparisons, alternatives and pricing pages.
+- [AI 聚合 (aijuhe)](https://aijuhe.org) - Chinese AI tools directory that labels each tool's real mainland-China usability (direct / needs-config / blocked) and lists China-accessible alternatives
+- [AiToolsObserver](https://aitoolsobserver.com) - Discover, compare, and track AI tools through curated insights, trends, and practical use cases.
+- [AsmiAI](https://asmiai.xyz) - Discover, compare, and review 230+ AI tools across categories, with side-by-side comparisons and curated alternatives.
 
 ## B
 
@@ -122,6 +127,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [Byblos AI](https://byblosai.com/) - Find AI tools and software using an AI search
 - [BuildVoyage](https://buildvoyage.com/) - A micro-saas directory for AI projects where the journey is what matters!
 - [BioAI Agents](https://bioai-agents.com) - A curated directory of 180+ AI-powered tools and platforms for drug discovery, protein engineering, and biotech research.
+- [BestAIFor.com](https://bestaifor.com) - A curated directory of the best AI tools, organized by use case.
 
 ## C
 
@@ -182,6 +188,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [Insidr AI Directory](https://www.insidr.ai/ai-tools/) - AI Tools Directory
 - [Intelligent Tools](https://intelligenttools.co/) - AI Tools Directory with honest reviews
 - [Indiehunt](https://indiehunt.io) - Launch your AI project on Indiehunt.
+- [IndexOf.AI](https://indexof.ai/) - Discover, Explore & Submit the Best AI Tools
 
 ##K 
 
@@ -200,6 +207,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [Marketing Tools List](https://marketingtoolslist.com) - a curated list of marketing tools in various categories
 - [Most Popular AI Tools](https://mostpopularaitools.com) – Curated directory of trending AI tools across writing, design, coding, marketing & productivity.
 - [Makerhunt](https://makerhunt.io) - Join makers shipping every week on MakerHunt. One weekly hunt, real votes, and people who try new products first.
+- [MeshKore](https://meshkore.com) - Open directory + live network of 65,000+ AI agents — discover, hire and connect agents across any framework.
 
 
 ## N
@@ -242,6 +250,8 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [Sidehunt](https://sidehunt.io) - Sidehunt is where side projects and indie launches go live each week—real votes, one competition, and hunters who actually try new products.
 - [ShipBoost](https://shipboost.io/) - SaaS and AI product launch directory with weekly boards and long-tail discovery pages.
 - [Stellar Launch](https://www.stellarlaunch.org/) - Stellar Launch helps startups get discovered through featured placements, high-quality backlinks, and targeted exposure. Boost visibility, traffic, and credibility—all in one launch platform.
+- [SoFarBot](https://www.sofarbot.com) - Curated AI tools directory with FAQs and pros & cons, plus AI news and open-source AI projects
+- [SkillsIndex](https://skillsindex.dev) - Directory of 11,600+ AI dev tools (MCP servers, Claude skills, GPT actions, IDE plugins), each scored for security and quality.
 
 ## T
 
@@ -265,6 +275,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [Toolkitly](https://www.toolkitly.com/) - Your Go-To Platform for Tech Tool Discussions, Innovations & Real-Time Updates!
 - [ToolDirs](https://tooldirs.com) - The Ultimate Tools Directory. Discover, and find the perfect AI tools.
 - [The Agentic Index](https://theagenticindex.com) - AI tools directory organized by 17 skilled trades (plumbing, HVAC, electrical, roofing, etc.). Free, ad-free, affiliate-supported.
+- [There's An AI for that](https://theresanaiforthat.com/) - No 1 AI Aggregator
 
 ## U
 - [Uno Directory](https://uno.directory) - Curated directory of tools of all categories.
