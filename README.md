@@ -116,6 +116,10 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [AI 聚合 (aijuhe)](https://aijuhe.org) - Chinese AI tools directory that labels each tool's real mainland-China usability (direct / needs-config / blocked) and lists China-accessible alternatives
 - [AiToolsObserver](https://aitoolsobserver.com) - Discover, compare, and track AI tools through curated insights, trends, and practical use cases.
 - [AsmiAI](https://asmiai.xyz) - Discover, compare, and review 230+ AI tools across categories, with side-by-side comparisons and curated alternatives.
+- [AI Website Directory](https://aiwebsitedirectory.com/) - A gamified community directory ranking the best artificial intelligence tools, platforms, and websites.
+- [AInexfinder](https://ainexfinder.com/) - Discover, compare, shortlist, and track AI tools with detailed reviews, smart categories, and powerful search.
+- [Agent Search Engine](https://agentsearchengine.app) - An independent, hand-curated index of AI agents, MCP servers, and frameworks — with pricing, adoption data, and honest guidance. Rankings are never sold.
+- [aiBusiness.ai](https://aibusiness.ai/) - Discover AI Consultants for small business.
 
 ## B
 
@@ -148,6 +152,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [Direct2App](https://www.direct2app.com/) - Find the best SaaS & AI for your business.
 - [Dofollow.Tools](https://dofollow.tools) - Submit on Dofollow.Tools and get dofollow backlinks
 - [Deeplaunch.io](https://deeplaunch.io/)) - The Ultimate Directory for Online Tools and Resources
+- [dailyaitools](https://dailyaitools.ai) - A new AI tool every weekday, tracked as facts: pricing, free plans, features, and side-by-side comparisons. No ratings, no reviews.
 - 
 ## E
 
@@ -232,6 +237,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [PoweredbyAI](https://poweredbyai.app) - AI TOOLS & PROMPTS!
 - [Productivity Tools](https://productivity.directory) - A curated productivity directory
 - [Pro Launch](https://prolaunch.net) - Pro Launch gives you a scheduled spotlight, a permanent project page and high-quality backlinks designed to keep driving clicks and search visibility after launch day.
+- [PulseGate](https://www.pulsegate.ai) - The global software index: public apps, models, agents and infrastructure, indexed as they ship, with no editorial gate
 
 ## S
 
@@ -279,10 +285,12 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 
 ## U
 - [Uno Directory](https://uno.directory) - Curated directory of tools of all categories.
+- [Use AI For](https://use-ai-for.com) - AI tools directory organized by profession
 
 ## V
 
 - [Victrays](https://www.Victrays.com/) - Find Ai tools | Ai Prompts | Plugins
+- [Vantaige](https://vantaige.io/) - Browse curated AI tools by type, usage categories and tags + Free in-house made AI tools.
 
 ## W
 
