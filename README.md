@@ -108,6 +108,9 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [AI Hustle](https://aihustle.tools)) - All the best ai tools in one place
 - [Aura++](https://auraplusplus.com) - Launch your project and get a featured launch blog post, social media promotions, high authority dofollow backlink and traffic.
 - [AIToolsHunt](https://aitoolshunt.com) - Comprehensive AI tools directory to discover the latest AI tools
+- [Appscribed](https://appscribed.com/) - AI tools directory and submission platform for discovering and listing AI software.
+- [AIHumanLove](https://aihumanlove.com) - Free AI tools directory with 1,500+ tools, 175+ prompt library, free courses, and interactive experiments. EN/ES/PT.
+- [AI Tools For You](https://aitoolsfor.you/) - Find practical AI tools for solopreneurs, creators, and small businesses.
 
 ## B
 
@@ -118,6 +121,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [Beyond AI Tools](https://www.beyondaitools.com/) - AI tools, solutions, best practices, and more — all with multilingual support, aiming to foster AI adoption across the globe.
 - [Byblos AI](https://byblosai.com/) - Find AI tools and software using an AI search
 - [BuildVoyage](https://buildvoyage.com/) - A micro-saas directory for AI projects where the journey is what matters!
+- [BioAI Agents](https://bioai-agents.com) - A curated directory of 180+ AI-powered tools and platforms for drug discovery, protein engineering, and biotech research.
 
 ## C
 
@@ -165,6 +169,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [Grabon AI Directory](https://www.grabon.in/indulge/ai-tools/) - The World’s Best & Largest Directory Of AI Tools
 - [God of Prompt](https://godofprompt.ai/best-ai-tools/) - 1000+ Best AI Tools for Marketing & Business
 - [GroupifyAI](https://groupify.ai/?ref=github) - Explore, Compare & Review Best Trending AI tools & AI courses on the top AI platform.
+- [GateOnAI](https://www.gateonai.com) - Curated directory of 470+ AI tools with side-by-side comparison, Stack Builder, and AI-powered tool finder.
 
 ## H
 
@@ -187,6 +192,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [LineZine AI Tool Directory](https://linezine.com/ai-tool-directory) - Curated list of AI tools for business use
 - [ListYourTool](https://www.listyourtool.com/) - Discover the best AI tools in one place
 - [Launch Vault](https://www.launchvault.dev/) - The Ultimate Product Launch Platform for Indie Hackers and Startups
+- [Launchpad](https://launchpad.ms) - Launchpad helps you discover the best AI, SaaS, and productivity tools launching today. Track daily winners, explore trending projects, and never miss the next breakout product.
 
 ## M
 
@@ -217,6 +223,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 
 - [PoweredbyAI](https://poweredbyai.app) - AI TOOLS & PROMPTS!
 - [Productivity Tools](https://productivity.directory) - A curated productivity directory
+- [Pro Launch](https://prolaunch.net) - Pro Launch gives you a scheduled spotlight, a permanent project page and high-quality backlinks designed to keep driving clicks and search visibility after launch day.
 
 ## S
 
@@ -233,6 +240,8 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [SaaSCity](https://saascity.io/) - Gamified SaaS directory where every listing becomes a building on a live isometric city map.
 - [Submit AI Tools](https://submitaitools.org) - Unleash AI’s Potential Discover Tools, Drive Innovation
 - [Sidehunt](https://sidehunt.io) - Sidehunt is where side projects and indie launches go live each week—real votes, one competition, and hunters who actually try new products.
+- [ShipBoost](https://shipboost.io/) - SaaS and AI product launch directory with weekly boards and long-tail discovery pages.
+- [Stellar Launch](https://www.stellarlaunch.org/) - Stellar Launch helps startups get discovered through featured placements, high-quality backlinks, and targeted exposure. Boost visibility, traffic, and credibility—all in one launch platform.
 
 ## T
 
@@ -255,6 +264,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [TrustedBy](https://www.trustedby.ai/) - AI Tools Trusted by Top Business Leaders, Operators & Professionals.
 - [Toolkitly](https://www.toolkitly.com/) - Your Go-To Platform for Tech Tool Discussions, Innovations & Real-Time Updates!
 - [ToolDirs](https://tooldirs.com) - The Ultimate Tools Directory. Discover, and find the perfect AI tools.
+- [The Agentic Index](https://theagenticindex.com) - AI tools directory organized by 17 skilled trades (plumbing, HVAC, electrical, roofing, etc.). Free, ad-free, affiliate-supported.
 
 ## U
 - [Uno Directory](https://uno.directory) - Curated directory of tools of all categories.
