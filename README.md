@@ -377,6 +377,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [ReviewRamble](https://www.reviewramble.com) - Independent reviews of AI tools, models and MCP servers, with ratings, current prices and comparisons.
 - [RankShark](https://rankshark.pro) - AI tools, models, agents and MCP servers ranked by public evidence; free submission, and paying never changes the rank
 - [RankInPublic](https://rankinpublic.xyz/agents) - Curated SaaS & AI product directory and weekly tournament launchpad (DR 55) with a public keyless Agent Submission API (`/api/agent/submit`, `/llms.txt`).
+- [Rocket Sloth Launch](https://rocketsloth.ai/launch/submit) - Free directory for vibe-coded web apps, games and tools. Submit a public HTTPS link for automated review.
 - [RunsBy.ai](https://www.runsby.ai/) - Public ledger and directory of 244 AI businesses with source-linked revenue figures, A0-A5 autonomy levels, and open CC BY 4.0 data.
 
 ## S
