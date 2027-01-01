@@ -180,6 +180,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [BestAIFor.com](https://bestaifor.com) - A curated directory of the best AI tools, organized by use case.
 - [BuiltByVibe](https://builtbyvibe.dev) - Community showcase and discovery directory for software built with AI coding tools.
 - [Botstest](https://botstest.com/) - Searchable directory of embodied AI and robotics resources, including hardware, software, models, datasets, and benchmarks.
+- [BrowseApps](https://browseapps.sh) - Open MIT directory where iOS and Android app creators list mobile apps via /submit/ so AI agents can navigate them using verified SKILL.md guides and App Maps. Free listing, no reciprocal badge or paid requirement.
 - [Build Stack Tools](https://buildstacktools.com) - Free directory of AI coding tools and app builders, with alternatives, comparisons and pricing pages. Free listing via /submit.
 - [BestAIApp](https://bestaiapp.co) - Independent reviews and side-by-side comparisons of AI and SaaS tools, with pricing checked on vendor sites.
 - [BuildStack](https://buildstack.tier11.com) - Type a job and get the best-fit AI tools, ranked with dated prices and plain-English strengths and watch-outs. Free.
