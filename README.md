@@ -309,6 +309,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [launched.tools](https://launched.tools/) - Human-reviewed directory of AI tools, each test-driven and scored out of 100
 - [LynxFlow](https://www.lynxflow.co/) - Curated bilingual directory of 410 AI tools across 20 categories with daily link checks and open JSON API.
 - [Lister](https://www.lister.ai/) - Top 10 rankings of AI tools, SaaS and agencies
+- [LaunchWoo](https://launchwoo.com) - Directory of AI apps, developer tools and AI devices with free listings, buying guides and comparisons.
 
 ## M
 
