@@ -337,6 +337,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [NeedAITool](https://www.needaitool.com) - Discover, compare, and benchmark 6,800+ AI tools across 14 categories with side-by-side matrices and llms.txt standard.
 - [NavifyAI](https://www.navifyai.net) - AI Tools Directory for Practical Workflows
 - [Noetio AI Marketing Tools](https://noetio.com/ai-marketing-tools) - Free directory of 770+ AI marketing tools in 9 groups. Price, free plan and features come from each vendor's own site, with sources and check dates. Free submission for makers.
+- [NorGamer](https://norgamer.com/) - Free directory of 3,900+ browser games made with AI coding tools, with video previews, English/Chinese pages, creator submissions and an MCP endpoint.
 
 ## O
 
