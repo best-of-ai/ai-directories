@@ -13,6 +13,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 
 - **Base on start letter:**
   - [A](#a)
+- [AdPlus](https://adplus.com) - Plan, launch and optimise ad campaigns across 13 networks from one brief, and find and recruit creators for influencer marketing — with AI that writes the creative and an autopilot that tunes the spend.
   - [B](#b)
   - [C](#c)
   - [D](#d)
