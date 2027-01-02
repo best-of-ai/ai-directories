@@ -166,6 +166,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [Altworthy](https://altworthy.com/is-there-an-ai-for) - Find AI tools by task and check which company owns each one.
 - [ai0006](https://ai0006.com/) - Open directory of 516 tracked LLMs, live leaderboards, 18 free API pools, 145 MCP presets, and free developer cost calculators.
 - [AI Selection Bureau (AI 選型局)](https://zvnuku2euqsjs.ok.kimi.link/) - Scenario-based AI tool rankings, release sources, and a free dependency self-assessment.
+- [Agent Industry](https://agentindustry.info/) - Search for AI agent providers and for jobs at AI companies: 21,000+ providers by industry and task with sources on every profile, and 160,000+ job listings by role and location. Free to suggest a provider.
 
 ## B
 
