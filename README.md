@@ -40,6 +40,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 ## Featured Directories
 
 - **[Productivity Directory](https://productivity.directory)** - Find, Search & Review AI Productivity Tools
+- **[WhiteLabelSaaS](https://whitelabelsaas.io)** - Curated directory of 90+ white-label SaaS and AI agency platforms with wholesale pricing and free verified vendor claims
 
 ## A
 
