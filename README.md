@@ -374,6 +374,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [RegHelm](https://reghelm.com) - Independent verdicts on the AI tools worth paying for, tested for small teams. Free listings; submit at https://reghelm.com/submit/
 - [Roopedia](https://roopedia.com/submit) - Bilingual (EN/FR) AI tools, verified SaaS pricing (<30d), and MCP server security directory (100% SFW, zero affiliate links)
 - [RankedAITool](https://rankedaitool.com) - An AI tools directory where every listing is hands-on tested and every entry price is verified by a person, with the confirmation date shown on each listing.
+- [RankeoAI](https://rankeoai.com) - Spanish-first AI tools directory with verified prices in euros, free plans, rankings by profession, alternatives and side-by-side comparisons.
 - [ReviewRamble](https://www.reviewramble.com) - Independent reviews of AI tools, models and MCP servers, with ratings, current prices and comparisons.
 - [RankShark](https://rankshark.pro) - AI tools, models, agents and MCP servers ranked by public evidence; free submission, and paying never changes the rank
 - [RankInPublic](https://rankinpublic.xyz/agents) - Curated SaaS & AI product directory and weekly tournament launchpad (DR 55) with a public keyless Agent Submission API (`/api/agent/submit`, `/llms.txt`).
